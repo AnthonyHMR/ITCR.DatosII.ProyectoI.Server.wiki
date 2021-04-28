@@ -1,0 +1,1 @@
+En esta sección se detallan algunos errores del juego que no han sido resueltos:
