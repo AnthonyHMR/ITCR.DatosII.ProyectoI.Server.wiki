@@ -2,3 +2,5 @@ Se utilizó Jira Software para manejar de forma remota la planificación y admin
 
 * Lista de características: Las características que presenta la aplicacion se representaron por medio de epics de Jira.
 * Historias de usuario distribuidas por criticalidad: A continuación se muestra una tabla con las historias de usuario divididas según su prioridad en la implementación del proyecto.
+* Hoja de ruta En la siguiente imagen se puede observar cómo se distribuyó a lo largo del tiempo la implementación de las diferentes características de la aplicación.
+* Tareas secundarias Las características principales mostradas al inicio fueron divididas en múltiples tareas secundarias que forman cada característica.
