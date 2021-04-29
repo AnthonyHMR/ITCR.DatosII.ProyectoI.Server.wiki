@@ -1,0 +1,1 @@
+![diagrama de clases](https://github.com/AnthonyHMR/ITCR.DatosII.ProyectoI.Server/blob/main/doc/Diagrama%20de%20clases%20(1).png)

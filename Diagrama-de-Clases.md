@@ -1,1 +1,0 @@
-![diagrama de clases](https://app.diagrams.net/#G15c8mSFxqeuxvWFISrNXQF9DgbnJbCnYD)
