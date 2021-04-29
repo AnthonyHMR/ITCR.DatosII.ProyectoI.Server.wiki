@@ -35,5 +35,5 @@ Los _features_ considerados son:<Br/>
 | Historia de usuario 12  | Historia de usuario 11  |
 |    | Historia de usuario 13  |
 * Hoja de ruta En la siguiente imagen se puede observar cómo se distribuyó a lo largo del tiempo la implementación de las diferentes características de la aplicación.
-![HojaRuta](https://camo.githubusercontent.com/ab5b89dc136b41a66916ac6548647f0273f29a989cd76ccf163e5d29d38c28a5/68747470733a2f2f692e696d6775722e636f6d2f6133636d3869692e706e67)
+![HojaRuta](https://drive.google.com/file/d/1FAb_nhbLV7Ar0NJivojgTSQ11jWE9YHf/view?usp=sharing)
 * Tareas secundarias Las características principales mostradas al inicio fueron divididas en múltiples tareas secundarias que forman cada característica.
