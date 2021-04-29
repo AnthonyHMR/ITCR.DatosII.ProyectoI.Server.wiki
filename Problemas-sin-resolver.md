@@ -6,4 +6,4 @@ Al mandar la dirección de memoria en la que se ubica la estructura se nota que 
 ## El conteo de referencias:
 De momento no se ha habilitado el correcto funcionamiento del conteo de referencias en un scope del código hecho en el IDE
 ## Garbage Collector:
-No se implemento la función del garbage collector para guardar y liberar la memoria ya usada.
+No se implemento la función del garbage collector la cual permite guardar y liberar la memoria ya usada.
