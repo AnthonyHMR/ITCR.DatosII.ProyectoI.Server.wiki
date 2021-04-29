@@ -37,3 +37,4 @@ Los _features_ considerados son:<Br/>
 * Hoja de ruta En la siguiente imagen se puede observar cómo se distribuyó a lo largo del tiempo la implementación de las diferentes características de la aplicación.
 ![HojaRuta](https://i.ibb.co/8bMmzxR/Screenshot-2021-04-27-230123.png)
 * Tareas secundarias Las características principales mostradas al inicio fueron divididas en múltiples tareas secundarias que forman cada característica.
+![epic1](https://i.ibb.co/DDFpbRh/Screenshot-2021-04-27-180253.png)![epic2](https://i.ibb.co/MRjQrGy/Screenshot-2021-04-27-180626.png)![epic3](https://i.ibb.co/bXd7wGr/Screenshot-2021-04-27-180802.png)![epic4](https://i.ibb.co/6JWxrP6/Screenshot-2021-04-27-180917.png)![epic5](https://i.ibb.co/mJNNQ13/Screenshot-2021-04-27-181136.png)![epic6](https://i.ibb.co/GFCw5wL/Screenshot-2021-04-27-181107.png)
