@@ -35,4 +35,5 @@ Los _features_ considerados son:<Br/>
 | Historia de usuario 12  | Historia de usuario 11  |
 |    | Historia de usuario 13  |
 * Hoja de ruta En la siguiente imagen se puede observar cómo se distribuyó a lo largo del tiempo la implementación de las diferentes características de la aplicación.
+![hoja de ruta](https://dochub.com/anthonymoro08/xP5LzojKaZkDGj0V7ZDlO3/screenshot-2021-04-27-175527-png)
 * Tareas secundarias Las características principales mostradas al inicio fueron divididas en múltiples tareas secundarias que forman cada característica.
